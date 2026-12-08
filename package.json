@@ -1,0 +1,15 @@
+{
+  "name": "bagu-notes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VLA、模仿学习与机器人强化学习笔记",
+  "scripts": {
+    "vendor": "node scripts/vendor.mjs",
+    "check": "node --check assets/app.js"
+  },
+  "devDependencies": {
+    "katex": "0.19.1",
+    "markdown-it": "15.0.3",
+    "markdown-it-texmath": "1.0.0"
+  }
+}

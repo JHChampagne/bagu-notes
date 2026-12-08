@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6854d8">
+  <meta name="description" content="持续更新的 VLA、模仿学习与机器人强化学习笔记。">
+  <title>八股学习笔记 · JHChampagne</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/katex.min.css">
+  <link rel="stylesheet" href="assets/vendor/texmath.css">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/vendor/markdown-it.min.js"></script>
+  <script defer src="assets/vendor/katex.min.js"></script>
+  <script defer src="assets/vendor/texmath.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">跳到正文</a>
+  <div id="progress" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">知</span><span>八股学习笔记<span class="brand-sub">JHChampagne / Learning in public</span></span></a>
+    <nav class="top-actions" aria-label="页面操作">
+      <a href="https://github.com/JHChampagne/bagu-notes" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+      <button id="theme-toggle" type="button" aria-label="切换深色模式">深色</button>
+    </nav>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" aria-label="笔记导航">
+      <label for="search" class="search-label">搜索笔记</label>
+      <div class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="关键词、算法、问题…" autocomplete="off"><kbd>/</kbd></div>
+      <div class="directory-label">内容目录 <span id="question-count"></span></div>
+      <nav id="toc" aria-label="章节目录"><p class="muted">正在加载目录…</p></nav>
+      <div class="sidebar-footer"><span class="small-label">KEEP LEARNING</span><p>把问题想清楚，<br>把知识慢慢积累。</p><a id="edit-link" href="https://github.com/JHChampagne/bagu-notes/edit/main/%E5%85%AB%E8%82%A1%E5%9B%9E%E7%AD%94.md" target="_blank" rel="noopener">编辑这份笔记</a></div>
+    </aside>
+    <main id="content" tabindex="-1">
+      <section class="intro">
+        <div class="eyebrow">MY LEARNING NOTEBOOK</div>
+        <h1>理解，记录，再进一步。</h1>
+        <p>关于 VLA、模仿学习与机器人强化学习的持续积累。</p>
+        <div class="meta"><span id="note-stats">正在读取笔记</span><span>Markdown 驱动 · 持续更新</span></div>
+      </section>
+      <div id="search-status" role="status" aria-live="polite" hidden></div>
+      <article id="notes" aria-busy="true"><p class="loading">正在打开学习笔记…</p></article>
+      <div id="empty" hidden><h2>没有找到相关内容</h2><p>试试算法名称，或换一个更短的关键词。</p><button id="clear-search" type="button">查看全部笔记</button></div>
+      <noscript><p>请启用 JavaScript 阅读网页，或<a href="八股回答.md">打开 Markdown 原文</a>。</p></noscript>
+      <footer class="page-footer"><span>学而时习之。</span><a href="八股回答.md">查看 Markdown 原文</a></footer>
+    </main>
+  </div>
+</body>
+</html>
